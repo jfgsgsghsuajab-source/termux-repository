@@ -1,0 +1,38 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+Codename: termux
+Version: 1
+Architectures: aarch64
+Description: stable repository
+Suite: stable
+Date: Sun, 19 Oct 2025 23:46:49 UTC
+Components: main
+MD5Sum:
+ da7f9d207566eda4bd5627d0349a21bd 3634 main/binary-aarch64/Packages
+ d707dc03785e945646ae4f0bb41aa9c8 1608 main/binary-aarch64/Packages.xz
+ a1aa0874434afa19d95e7978eab91242 8228 main/Contents-aarch64
+ 04c7c64286171f37ee3240e1f794694d 872 main/Contents-aarch64.xz
+SHA1:
+ 58f4151f2c2f2d1105ebb1e0ba7b25bac1482423 3634 main/binary-aarch64/Packages
+ f95775477ac28434f37e70edf32e99b7d498ae47 1608 main/binary-aarch64/Packages.xz
+ 90e1ef4f15faf74a3fb1288242548dda53fe4977 8228 main/Contents-aarch64
+ 8ae4f7b759a49d850e0f22374ac9e5e0449e14fd 872 main/Contents-aarch64.xz
+SHA256:
+ b39b7f8851b4b358210ad8862d71cbfdd63f74fd5dbff99dba698b46727205a7 3634 main/binary-aarch64/Packages
+ db71a85755dc9585d1ca023a22d806aa67cd0767b0d0af07f3d04fce1c8ea1d7 1608 main/binary-aarch64/Packages.xz
+ ffcfd8b09f7692cc0fff751c6bc53f409977673fed3ee1fc1ab7b73f058e0d87 8228 main/Contents-aarch64
+ 29d427d011dc54d94fb3ebe8d388f833f8f8e5f91eebb9b538519d51be2dbf91 872 main/Contents-aarch64.xz
+SHA512:
+ f38882e293681708af80c0e7b5743e4dc43fde082ac2a4e254547d08ff4f781c58be939fbfbb4c39612c00c7ce74e4a46aba8336f9436bc19a2ff0a10f6fabad 3634 main/binary-aarch64/Packages
+ 75503f4f521e387c24dcee3f74029549875b4bc08886d08b3c720976de3167ede149a004a2544dddd95c014069cb5a5c0a10ed5e4d31123ed39f6cf6af57ae21 1608 main/binary-aarch64/Packages.xz
+ 70498e437202a356b004cc176417d88fc941cd79b293b9cfd4ae2bdec9c1b65d20844a95031ec69892031d8c38bd1b61cf51a187740a41f9ccf26c89e753ee9e 8228 main/Contents-aarch64
+ af231e5ab3714204b02e2b662af9dfdc3eeb1a03f1d6fb202116f0f984c0da57be8df2f7b70ea55e1a69dd86fb202730ba7789a243083769a41760f0663969b3 872 main/Contents-aarch64.xz
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYIADkWIQRP55KBDibP07vuyHu2/m4NhbZ/BAUCaPV4ahsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMSwzLDIACgkQtv5uDYW2fwRTsAEAziaGg579efSINnXmTLUA
+T9qfBsAucazFA/ZEllONg50BAIIl5o7PcN9CRHIVdknTc8ZDivvu3IRMsu/QQSzX
+AhEJ
+=Aj1d
+-----END PGP SIGNATURE-----

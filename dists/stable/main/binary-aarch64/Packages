@@ -1,0 +1,81 @@
+Package: gnupg
+Architecture: aarch64
+Installed-Size: 5504
+Maintainer: @TheJarAiCyberCode-Official
+Version: 2.5.12
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgnutls, libgpg-error, libksba, libnpth, libsqlite, readline, pinentry, resolv-conf, zlib
+Conflicts: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Replaces: gnupg2 (<< 2.2.9-1), dirmngr (<< 2.2.17-1)
+Suggests: scdaemon
+Description: Implementation of the OpenPGP standard for encrypting and signing data and communication
+Filename: dists/stable/main/binary-aarch64/gnupg_2.5.12_aarch64.deb
+Size: 1404128
+MD5Sum: d35912cb9569c434702bc92f693189fc
+SHA1: 1167cd098cefdeb1ea4ca9f0d5670c5087c0a33c
+SHA256: 0caea7c72dc7c72a648a836f3221e7b2d226095fce427fe943f3786e2b469c6f
+SHA512: 3b438c8384813e62ef534bed2351d96283479699f36d2ad62c11636b654759fef82c3499adb530ba82200f299e675ff1b252551c81f3a388b0c62b50a793d0c3
+
+Package: gpgv
+Architecture: aarch64
+Installed-Size: 503
+Maintainer: @TheJarAiCyberCode-Official
+Version: 2.5.12
+Homepage: https://www.gnupg.org/
+Depends: libassuan, libbz2, libgcrypt, libgpg-error, libnpth, zlib
+Description: GNU privacy guard - signature verification tool
+Filename: dists/stable/main/binary-aarch64/gpgv_2.5.12_aarch64.deb
+Size: 187604
+MD5Sum: 670595b12247193bc6928cb092fd79c8
+SHA1: 185f754e2883e6a41fa65b5692b9fd29030dee92
+SHA256: ec1016c75d25bfa6b2827268b2482ff187aefbe3c2a4543ea358095ed9cd6aac
+SHA512: 1c1273bd9d55bb74ee6fcba0232ceb58f182293fc94ae15abc79bf6e08834d2385238a1db57924eaa2fc40853a088bc9a173dc3ee89c8762853df5a4c513bb2a
+
+Package: libgpg-error-static
+Architecture: aarch64
+Installed-Size: 297
+Maintainer: @TheJarAiCyberCode-Official
+Version: 1.56
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Depends: libgpg-error (= 1.56)
+Description: Static libraries for libgpg-error
+Filename: dists/stable/main/binary-aarch64/libgpg-error-static_1.56_aarch64.deb
+Size: 65496
+MD5Sum: a73c6e9f066f204171fefa831c69674a
+SHA1: b3f52e483d2d0a806c31a5c5c84439c10948dbb5
+SHA256: c06d193a11f0952e0069331cab1ed4dd9840222b6b273ce4226ec8b02f474a60
+SHA512: abc2bec6dad384d1552047c877c1d6af8cf8cadd69d0def5b1c20a9919e34379e0a16e146be88dbd093f881242f4142a593342797d37dec72f0a2ac8ee75309e
+
+Package: libgpg-error
+Architecture: aarch64
+Installed-Size: 596
+Maintainer: @TheJarAiCyberCode-Official
+Version: 1.56
+Homepage: https://www.gnupg.org/related_software/libgpg-error/
+Breaks: libgpg-error-dev
+Replaces: libgpg-error-dev
+Description: Small library that defines common error values for all GnuPG components
+Filename: dists/stable/main/binary-aarch64/libgpg-error_1.56_aarch64.deb
+Size: 120548
+MD5Sum: 14298306f017ebe36437698029a40bf7
+SHA1: 2adf648f8aab868ab3503addce440ca386fb9491
+SHA256: b7ef1acd7931b59ec254b738a95b3d8b09bbcf0cf08b2309a21e1b643ed0dc3e
+SHA512: a9be0737f876569f04e86f66f5582ed7a687ef365ab5f2ddfe44bbeb8e4748461080ad2e5f498edb48dfded37d8b80fbe68c9d6163b7f9f8877e9de581d7ae22
+
+Package: scdaemon
+Architecture: aarch64
+Installed-Size: 503
+Maintainer: @TheJarAiCyberCode-Official
+Version: 2.5.12
+Homepage: https://www.gnupg.org/
+Depends: libgcrypt, libksba, libgpg-error, libassuan, libnpth, libusb, gnupg (= 2.5.12)
+Conflicts: gnupg (<< 2.3.3-2)
+Replaces: gnupg (<< 2.3.3-2)
+Description: Daemon invoked by gpg to manage smartcards
+Filename: dists/stable/main/binary-aarch64/scdaemon_2.5.12_aarch64.deb
+Size: 183688
+MD5Sum: 34445d82c25674978e5bdf92e5898141
+SHA1: 7726ac212723ea5e5751ebf35549122ebd78a1a8
+SHA256: e64ad1c73c755ef7f1106cf00c479b056d13c62b700552fa22b015c97ab13a07
+SHA512: 2e177cc8297ebf852cfb51b3f8c76aaf99e27e0646bb5eb9152169b48b263a66d7ee6f7b6bf7d6ebf8b44a45054c63c208a63c6420aa03f89d5058dfe0626509
+
